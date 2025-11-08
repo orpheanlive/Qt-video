@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/file.svg</file>
+        <file>icon/left.svg</file>
+        <file>icon/music.svg</file>
+        <file>icon/mute.svg</file>
+        <file>icon/pause.svg</file>
+        <file>icon/play.svg</file>
+        <file>icon/right.svg</file>
+        <file>icon/sound.svg</file>
+    </qresource>
+</RCC>
